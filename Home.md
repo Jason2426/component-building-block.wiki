@@ -12,6 +12,12 @@ Omdat wij voor de DDA Vacature site een redelijk statische website moesten bouwe
 
 # Ontwerpen 🎨 
 
+### [Figma Project / Component building block](https://www.figma.com/design/Fvnt2ejJqS6ZgAi0baO1z8/Component-building-block?node-id=0-1&t=LedeclTMycVS3zbV-1)
+Verschillende variaties voor het dropdown menu component, allereerst onderzocht welke iconen met dropdown filters worden geassocieerd in webdesign en daarmee veel gexperimenteerd. Daarnaast heb ik me gehouden aan de style van het opgeleverde design voor de website en niet out of bounds gegaan. 
+
+<img width="600" src="https://github.com/user-attachments/assets/f4c415e9-9820-4bb8-8e02-47af4a7a7a0e">
+
+### [Breakdownschetsen]()
 
 
 ***
